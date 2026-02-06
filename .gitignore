@@ -1,6 +1,17 @@
+
+#Browsers uitsluiten
 chromium/
 mozilla/
+
+#Communication apps uitsluiten
 discord/
 slack/
-spotify/
+Element/
 
+#Overige apps
+spotify/
+libreoffice/
+
+#Cache mappen
+PulseAudio/
+fontconfig/
